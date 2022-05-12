@@ -4,6 +4,7 @@ Here's some simple steps as a reference:
 1. Use our product(s)
 2. Found a bug or issue or vulnerability? Take screenshots when you reproduce it
 3. Create GitHub Issues in the master repository using the template
+4. If you did hacked our server or someone else's account, please report what exactly you did so we can restore these affected/junked data
 
 But the scope not including these following:
 * **Not Implemented features** If we not yet announce a new feature that means is not finished and we still working on it
