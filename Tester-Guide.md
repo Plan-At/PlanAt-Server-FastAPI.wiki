@@ -8,7 +8,7 @@ Steps:
 5. If you didn't found anything, you should still provide some _evidence_ that you worked on this
 
 Here're some example of vulnerabilities to looking at:
-* Backend server's real IP address (but don't post it publicly)
+* Backend server's real IP address (but don't post it publicly if you found it)
 * Unsensitized user-input 
 * Remote code-execution/file-inclusion
 * View other user's non-public information
