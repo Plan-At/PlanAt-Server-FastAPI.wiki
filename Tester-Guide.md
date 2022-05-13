@@ -7,10 +7,10 @@ Steps:
 4. If you did hacked our server or someone else's account, please report what exactly you did so we can restore these affected/junked data
 5. If you didn't found anything, you should still provide some _evidence_ that you worked on this
 
-Here're some hint of what you could do/vulnerabilities to looking at:
-* Find out backend server's real IP address (but don't post it publicly)
-* Unsensitized t user-input 
-* Find out is there any possibility for remote code-execution/file-inclusion
+Here're some example of vulnerabilities to looking at:
+* Backend server's real IP address (but don't post it publicly)
+* Unsensitized user-input 
+* Remote code-execution/file-inclusion
 * View other user's non-public information
 * Return back harmful data to user (e. g. XSS, cookie-stuffing)
 * Overloading the server with few requests
