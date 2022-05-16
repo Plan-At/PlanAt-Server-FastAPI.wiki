@@ -20,7 +20,6 @@ But the scope not including these following:
 * **Social Engineering** You should not look at our screen or password manager to steal the token!
 * **Brutal Force** You don't have a massive botnet or quantum computer to do this computation, well actually the 1C2G server would already not responding
 * **Excessive Requests/Stress Test** Unfortunately some service we used is consumption-based so we don't want to run out of credits in free tier. IN EXTREME CONDITION WE MAY BAN YOUR IP
-* **Code Style** We trying to make the code looks not manually but not explicitly adhere to a style-guide or linter
 * **Demo Data** There are some account with publicized credential for demonstration purpose
 
  
