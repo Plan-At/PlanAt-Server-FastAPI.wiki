@@ -19,7 +19,7 @@ Here're some tasks or example of vulnerabilities to looking at:
 But the scope not including these following:
 * **Not Implemented features** If we not yet announce a new feature that means is not finished and we still improving it
 * **Social Engineering** You should not look at our screen or password manager to steal the token!
-* **Brutal Force** You don't have a massive botnet or quantum computer to do this computation, well actually the 1C2G server would already not responding
+* **Brute Force** You don't have a massive botnet or quantum computer to do this computation, well actually the 1C2G server would already not responding
 * **Excessive Requests/Stress Test** Unfortunately some service we used is consumption-based so we don't want to run out of credits in free tier. IN EXTREME CONDITION WE MAY BAN YOUR IP
 * **Demo Data** There are some account with publicized credential for demonstration purpose
 
