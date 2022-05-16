@@ -14,6 +14,7 @@ Here're some tasks or example of vulnerabilities to looking at:
 * View other user's non-public information
 * Return back harmful data to user (e. g. XSS, cookie-stuffing)
 * Overloading the server with few requests
+* Or just looking at our codes to find some terrible designs and explains why they're bad
 
 But the scope not including these following:
 * **Not Implemented features** If we not yet announce a new feature that means is not finished and we still improving it
